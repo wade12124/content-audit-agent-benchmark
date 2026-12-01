@@ -48,3 +48,10 @@ node scripts/score.mjs --label 留出集V1V3 --outdir out/holdout
 ## 已知边界
 
 单标注者、样本量演示级、单执行体单次运行、原型≠生产部署——详见主文档 §5。
+
+## 许可证（双许可）
+
+- **代码与文档**（`scripts/`、`prompts/`、`skill_审核规则库/`、README 与主文档）：**MIT**，见 [LICENSE](LICENSE)。
+- **数据**（`corpus/` 评审语料、`testset*.json` 标注集、`out/` 全部基准产物）：**CC BY-NC 4.0**（署名-非商业性使用），法律原文见 [LICENSE-DATA-CC-BY-NC-4.0.txt](LICENSE-DATA-CC-BY-NC-4.0.txt)（creativecommons.org 官方 legalcode）。
+
+即：管线代码可自由复用（含商用）；基准数据与语料可署名用于研究/评测，**不得商用**（含打包转售、嵌入商用产品）。
