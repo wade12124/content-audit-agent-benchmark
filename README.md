@@ -19,6 +19,8 @@ The corpus (three report versions + three adversarial review logs, self-authored
 
 **Licensing (dual):** code & docs under MIT; all benchmark data (`corpus/`, test sets, `out/`) under **CC BY-NC 4.0** (attribution required, **no commercial use**).
 
+**Full English documentation:** the complete methodology document is translated in [WORKFLOW_EN.md](WORKFLOW_EN.md) (§0–§7 + self-check, all numbers carried over verbatim), and the rule library in [RULES_EN.md](RULES_EN.md) (five risk classes, twelve rules, ten case anchors). The Chinese originals remain authoritative for re-runs; the corpus and annotated data stay in Chinese by design (they are the benchmark objects themselves — translating them would break the verbatim-evidence gold labels).
+
 ## 核心结论（先读这里）
 
 - 知识库方案（B）在主集上分类/动作 13/13 满分，但该指标只等于**离线可复现性**；
@@ -30,6 +32,7 @@ The corpus (three report versions + three adversarial review logs, self-authored
 | 路径 | 内容 |
 |---|---|
 | `内容安全审核Agent工作流_完整实现.md` | 主文档：工作流设计、评估结果、留出测试、局限性、修订记录 |
+| `WORKFLOW_EN.md` / `RULES_EN.md` | 主文档与规则库的完整英文译文（数字与规则 ID 逐字保留，中文原件为准） |
 | `skill_审核规则库/` | 审核规则库（人读 SKILL.md + 机读 `rules.json`：12 条规则含判据要素组/修复标记/lint 触发词表 + 10 案例锚） |
 | `prompts/` | 三个提示词模板：`classify_generic.md`（A 条件）、`classify_with_rules.md`（B 条件）、`recheck.md`（复核层） |
 | `scripts/` | 五个可复跑脚本（Node，路径全相对）：`build_testset.mjs` / `preprocess.mjs` / `retrieve.mjs` / `build_holdout.mjs` / `score.mjs` |
