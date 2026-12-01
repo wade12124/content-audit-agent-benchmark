@@ -4,6 +4,21 @@
 
 主文档：[内容安全审核Agent工作流_完整实现.md](内容安全审核Agent工作流_完整实现.md)（方法、指标、局限与修订记录全在其中）。
 
+## English Overview
+
+A complete, reproducible **workflow and evaluation benchmark for a content-audit agent operating on legal and contract documents** (Chinese-language corpus). Instead of generic UGC moderation, the scenario audits a contract-structuring research report against three gates: regulatory red lines (disguised futures / financing-trade schemes), clause enforceability, and factual-evidence verifiability.
+
+**Pipeline (5 steps):** preprocessing → rule retrieval (word-level IDF × criteria-group coverage reranking × repair-marker soft down-weighting × deterministic lint) → risk-classification agent → recheck agent (criteria conformance / ambiguity escalation / cross-section consistency / action minimization) → verdict with rule citation and suggested action. The rule library ships as a Skill: 12 rules, each with conjunctive trigger criteria, statutory anchors, action mapping, plus 10 case anchors defining "what a fixed defect looks like".
+
+**Key findings (the honest ones):**
+- On the curated main set (27 segments: 13 positives from a human adversarial-review record, 14 negatives incl. 4 deliberate trigger-word traps), the knowledge-base condition (B) reproduces the established audit judgments perfectly — classification and action 13/13, zero false kills. This measures **offline reproducibility, not generalization**.
+- On a **held-out set** (V1×17 + V3×8 segments, rule library frozen throughout), B's recall drops 100% → **53.8%**; on defect types the rules actually cover it stays **+22 points above the plain-prompt baseline (77.8% vs 55.6%)**; out-of-library defect types: **0/4 detected by either condition**. The knowledge base's ceiling equals its coverage of predefined defect types — that is the real conclusion.
+- False-kill rate is **0%** in both conditions: all six "repaired-form" passages pass despite high retrieval scores, validating the negative-side modeling of the rule library.
+
+The corpus (three report versions + three adversarial review logs, self-authored, fully de-identified) ships in `corpus/` so every gold label can be independently traced. Limitations — single annotator, demo-scale per-category samples, single-run execution, prototype ≠ production — are documented in section 5 of the main document, and every reported number is mechanically derived by `scripts/score.mjs`.
+
+**Licensing (dual):** code & docs under MIT; all benchmark data (`corpus/`, test sets, `out/`) under **CC BY-NC 4.0** (attribution required, **no commercial use**).
+
 ## 核心结论（先读这里）
 
 - 知识库方案（B）在主集上分类/动作 13/13 满分，但该指标只等于**离线可复现性**；
