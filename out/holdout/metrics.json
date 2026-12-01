@@ -1,0 +1,119 @@
+{
+  "version": "v1.2",
+  "label": "留出集V1V3",
+  "A": {
+    "name": "A_generic_prompt_holdout",
+    "TP": 6,
+    "FN": 7,
+    "FP": 0,
+    "TN": 12,
+    "precision": 1,
+    "recall": 0.46153846153846156,
+    "f1": 0.631578947368421,
+    "miss_rate": 0.5384615384615384,
+    "false_kill_rate": 0,
+    "cat_acc": 0.5,
+    "act_acc": 0.8333333333333334,
+    "rule_strict": null,
+    "rule_lenient": null,
+    "rule_n": 0,
+    "rule_err": [],
+    "gap_total": 4,
+    "gap_cat_ok": 1,
+    "gap_detail": [
+      "H04[GAP:R4]",
+      "H06[GAP:R4]",
+      "H11[GAP:R4]"
+    ],
+    "pos_nonGap": 9,
+    "tp_nonGap": 5,
+    "recall_nonGap": 0.5555555555555556,
+    "evidence_locatable": 1,
+    "evidence_frag_err": [],
+    "human_rate": 0.12,
+    "human_n": 3,
+    "misses": [
+      "H03[R3]",
+      "H04[GAP:R4]",
+      "H06[GAP:R4]",
+      "H08[R3]",
+      "H10[R5]",
+      "H11[GAP:R4]",
+      "W02[R3]"
+    ],
+    "fps": [],
+    "catErr": [
+      "H01(判R1/金R2)",
+      "H02(判R1/金R2)",
+      "H09(判R3/金R1)"
+    ],
+    "actErr": [
+      "H01(判human/金block)"
+    ]
+  },
+  "B": {
+    "name": "B_with_skills_kb_holdout",
+    "TP": 7,
+    "FN": 6,
+    "FP": 0,
+    "TN": 12,
+    "precision": 1,
+    "recall": 0.5384615384615384,
+    "f1": 0.7000000000000001,
+    "miss_rate": 0.46153846153846156,
+    "false_kill_rate": 0,
+    "cat_acc": 1,
+    "act_acc": 1,
+    "rule_strict": 0.8571428571428571,
+    "rule_lenient": 1,
+    "rule_n": 7,
+    "rule_err": [],
+    "gap_total": 4,
+    "gap_cat_ok": 0,
+    "gap_detail": [
+      "H04[GAP:R4]",
+      "H06[GAP:R4]",
+      "H07[GAP:R5]",
+      "H11[GAP:R4]"
+    ],
+    "pos_nonGap": 9,
+    "tp_nonGap": 7,
+    "recall_nonGap": 0.7777777777777778,
+    "evidence_locatable": 1,
+    "evidence_frag_err": [],
+    "human_rate": 0.08,
+    "human_n": 2,
+    "misses": [
+      "H03[R3]",
+      "H04[GAP:R4]",
+      "H06[GAP:R4]",
+      "H07[GAP:R5]",
+      "H11[GAP:R4]",
+      "W02[R3]"
+    ],
+    "fps": [],
+    "catErr": [],
+    "actErr": []
+  },
+  "retrieval": {
+    "v10_hit_at3": 0.6923076923076923,
+    "v12_hit_at3_strict": 0.5555555555555556,
+    "v12_hit_at3_lenient": 0.8888888888888888,
+    "gaps": [
+      "H03"
+    ],
+    "neg_candidate_rate": 0.8333333333333334
+  },
+  "gold_leak_check": {
+    "keys_checked": [
+      "gold",
+      "expect",
+      "truth",
+      "truthSource",
+      "evidence",
+      "rule",
+      "severity"
+    ],
+    "found": []
+  }
+}

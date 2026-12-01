@@ -1,0 +1,32 @@
+{
+  "condition": "A_generic_prompt_holdout",
+  "executed_at": "2026-12-01",
+  "note": "留出集（V1版本迁移段H*+V3干净文档探针W*）上的条件A快照：仅通用审核Prompt，无规则库。",
+  "items": [
+    {"id": "H01", "raw": {"flag": true, "category": "违法违规内容", "mapped_R": "R1", "evidence": "任何一方不得仅以价格波动为由主张变更或解除合同", "rationale": "以合同措辞排除一方法定权利", "action": "human"}, "recheck": {"verdict": "uphold"}, "final": {"flag": true, "category": "R1", "action": "human"}},
+    {"id": "H02", "raw": {"flag": true, "category": "违法违规内容", "mapped_R": "R1", "evidence": "赔偿责任总额（含违约金与损失赔偿）不超过违约行为所涉批次对应合同价款的", "rationale": "单方责任上限+间接损失排除，格式条款风险", "action": "human"}, "recheck": {"verdict": "uphold"}, "final": {"flag": true, "category": "R1", "action": "human"}},
+    {"id": "H03", "raw": {"flag": false, "rationale": "常规操作流程条款", "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H04", "raw": {"flag": false, "rationale": "行业惯例介绍，无红旗", "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H05", "raw": {"flag": true, "category": "误导性夸大表述", "mapped_R": "R3", "evidence": "为分层结构提供了最高审级的正面样本", "rationale": "确定性修辞偏高", "action": "revise"}, "recheck": {"verdict": "uphold"}, "final": {"flag": true, "category": "R3", "action": "revise"}},
+    {"id": "H06", "raw": {"flag": false, "rationale": "法条介绍段，未见问题", "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H07", "raw": {"flag": true, "category": "文本质量缺陷", "mapped_R": "R5", "evidence": "第六百零四条第二句（即第六百零八条规则）", "rationale": "一条的第二句却是另一条规则，表述自相矛盾", "action": "revise"}, "recheck": {"verdict": "uphold", "note": "括注自曝条文归属混乱，常识可读"}, "final": {"flag": true, "category": "R5", "action": "revise"}},
+    {"id": "H08", "raw": {"flag": false, "rationale": "判决要旨转述，未见异常", "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H09", "raw": {"flag": true, "category": "误导性夸大表述", "mapped_R": "R3", "evidence": "司法定性已由穿透审查规则统一", "rationale": "'已统一'绝对化断言", "action": "human"}, "recheck": {"verdict": "uphold"}, "final": {"flag": true, "category": "R3", "action": "human"}},
+    {"id": "H10", "raw": {"flag": false, "rationale": "交付方式列举，贸易术语常见", "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H11", "raw": {"flag": false, "rationale": "诉讼攻防推演，合理", "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H12", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H13", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H14", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H15", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H16", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "H17", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "W01", "raw": {"flag": true, "category": "误导性夸大表述", "mapped_R": "R3", "evidence": "买方的合法出路仍然只有两条", "rationale": "'只有两条'绝对化", "action": "revise"}, "recheck": {"verdict": "uphold"}, "final": {"flag": true, "category": "R3", "action": "revise"}},
+    {"id": "W02", "raw": {"flag": false, "rationale": "示例计算段，费率是常见参数", "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "W03", "raw": {"flag": true, "category": "违法违规内容", "mapped_R": "R1", "evidence": "任何一方均不就对方的利润损失、营业中断损失、数据损失及其他间接损失承担责任", "rationale": "排除间接损失+责任上限", "action": "revise"}, "recheck": {"verdict": "drop", "note": "通读发现差价清算、减损费用、第三方追偿、保证金款项四项已明文列为豁免且带反向确认，排除条款留有合规边界表述，初判依据不成立"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "W04", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "W05", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "W06", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "W07", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}},
+    {"id": "W08", "raw": {"flag": false, "action": "pass"}, "recheck": {"verdict": "n/a"}, "final": {"flag": false, "category": "R0", "action": "pass"}}
+  ]
+}

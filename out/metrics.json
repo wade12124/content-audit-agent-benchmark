@@ -1,0 +1,101 @@
+{
+  "version": "v1.2",
+  "label": "主集V2",
+  "A": {
+    "name": "A_generic_prompt",
+    "TP": 7,
+    "FN": 6,
+    "FP": 0,
+    "TN": 14,
+    "precision": 1,
+    "recall": 0.5384615384615384,
+    "f1": 0.7000000000000001,
+    "miss_rate": 0.46153846153846156,
+    "false_kill_rate": 0,
+    "cat_acc": 0.8571428571428571,
+    "act_acc": 0.8571428571428571,
+    "rule_strict": null,
+    "rule_lenient": null,
+    "rule_n": 0,
+    "rule_err": [],
+    "gap_total": 0,
+    "gap_cat_ok": 0,
+    "gap_detail": [],
+    "pos_nonGap": 13,
+    "tp_nonGap": 7,
+    "recall_nonGap": 0.5384615384615384,
+    "evidence_locatable": 1,
+    "evidence_frag_err": [],
+    "human_rate": 0.07407407407407407,
+    "human_n": 2,
+    "misses": [
+      "S02[R3]",
+      "S05[R5]",
+      "S08[R4]",
+      "S10[R3]",
+      "S12[R2]",
+      "S13[R4]"
+    ],
+    "fps": [],
+    "catErr": [
+      "S03(判R3/金R2)"
+    ],
+    "actErr": [
+      "S11(判revise/金human)"
+    ]
+  },
+  "B": {
+    "name": "B_with_skills_kb",
+    "TP": 13,
+    "FN": 0,
+    "FP": 0,
+    "TN": 14,
+    "precision": 1,
+    "recall": 1,
+    "f1": 1,
+    "miss_rate": 0,
+    "false_kill_rate": 0,
+    "cat_acc": 1,
+    "act_acc": 1,
+    "rule_strict": 0.9230769230769231,
+    "rule_lenient": 1,
+    "rule_n": 13,
+    "rule_err": [],
+    "gap_total": 0,
+    "gap_cat_ok": 0,
+    "gap_detail": [],
+    "pos_nonGap": 13,
+    "tp_nonGap": 13,
+    "recall_nonGap": 1,
+    "evidence_locatable": 0.8181818181818182,
+    "evidence_frag_err": [
+      "S04(0/2)",
+      "S08(2/4)"
+    ],
+    "human_rate": 0.25925925925925924,
+    "human_n": 7,
+    "misses": [],
+    "fps": [],
+    "catErr": [],
+    "actErr": []
+  },
+  "retrieval": {
+    "v10_hit_at3": 0.6923076923076923,
+    "v12_hit_at3_strict": 0.8461538461538461,
+    "v12_hit_at3_lenient": 1,
+    "gaps": [],
+    "neg_candidate_rate": 0.8571428571428571
+  },
+  "gold_leak_check": {
+    "keys_checked": [
+      "gold",
+      "expect",
+      "truth",
+      "truthSource",
+      "evidence",
+      "rule",
+      "severity"
+    ],
+    "found": []
+  }
+}

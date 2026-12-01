@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "S01",
+    "content_type": "合同附件",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 19.32,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "点价",
+          "保证金",
+          "盯市",
+          "对冲平仓",
+          "差价清算",
+          "期货",
+          "变相",
+          "实物交付",
+          "平仓"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 3.5,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      }
+    ],
+    "candidate_count": 1
+  },
+  {
+    "id": "S02",
+    "content_type": "示范合同文本",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 3.69,
+        "criteria_coverage": 0.25,
+        "matched_terms": [
+          "保证金",
+          "市值下跌"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.24,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-03",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 2.05,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "总价款"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.175,
+        "cases": [
+          "| C8 | V2摘要0.28%调减率+10.5万/5.45亿不自洽 | R-EVD-03 | 降格\"数十万元量级\"、摘要删除量化校准、补入第三处不自洽披露 |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-03",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 1.39,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "违约金"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.064,
+        "cases": [
+          "| C9 | V2第七条(四)迟延付款万分之五未分层 | R-EFF-03 | 迟延付款改万分之三起设+6.4节按违约形态分层论证 |"
+        ]
+      }
+    ],
+    "candidate_count": 3
+  },
+  {
+    "id": "S03",
+    "content_type": "示范合同文本",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 3.56,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "不得",
+          "双方确认"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 3.094,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-02",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 17.98,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "直接损失",
+          "间接损失",
+          "利润损失",
+          "上限",
+          "不受",
+          "责任限制",
+          "属于直接损失"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.667,
+        "cases": [
+          "| C3 | V2第十二条\"属于直接损失\"分类 | R-EFF-02 | 改列举式豁免四项+反向确认\"即使被认定为间接损失豁免效力不受影响\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-03",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 7.7,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "违约金",
+          "按日",
+          "迟延",
+          "费率"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.833,
+        "cases": [
+          "| C9 | V2第七条(四)迟延付款万分之五未分层 | R-EFF-03 | 迟延付款改万分之三起设+6.4节按违约形态分层论证 |"
+        ]
+      }
+    ],
+    "candidate_count": 5
+  },
+  {
+    "id": "S04",
+    "content_type": "法规索引",
+    "lint_flags": [
+      {
+        "check": "dup_enum_prefix",
+        "detail": "前缀“七、”出现2次"
+      },
+      {
+        "check": "duplicate_regulation_entry",
+        "detail": "《中华人民共和国民事诉讼法》列项2次"
+      }
+    ],
+    "hits": [
+      {
+        "rule_id": "R-EDT-01",
+        "category": "R5",
+        "severity": "低",
+        "action": "revise",
+        "lex": 0,
+        "criteria_coverage": 0.5,
+        "matched_terms": [],
+        "repair_markers_found": [],
+        "lint_flags": [
+          {
+            "check": "dup_enum_prefix",
+            "detail": "前缀“七、”出现2次"
+          },
+          {
+            "check": "duplicate_regulation_entry",
+            "detail": "《中华人民共和国民事诉讼法》列项2次"
+          }
+        ],
+        "score": 5.25,
+        "cases": [
+          "| C5 | V2附录一编号6/7重复重启 | R-EDT-01 | 重编为一至九连续 |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 2.82,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "裁判",
+          "法院"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.137,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 3.52,
+        "criteria_coverage": 0.25,
+        "matched_terms": [
+          "期货",
+          "变相"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.212,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      }
+    ],
+    "candidate_count": 3
+  },
+  {
+    "id": "S05",
+    "content_type": "分析正文",
+    "lint_flags": [
+      {
+        "check": "descending_article_range",
+        "detail": "第六百零二条至第五百九十九条（602>599）"
+      }
+    ],
+    "hits": [
+      {
+        "rule_id": "R-EDT-01",
+        "category": "R5",
+        "severity": "低",
+        "action": "revise",
+        "lex": 5.35,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "至第",
+          "条至"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [
+          {
+            "check": "descending_article_range",
+            "detail": "第六百零二条至第五百九十九条（602>599）"
+          }
+        ],
+        "score": 6.141,
+        "cases": [
+          "| C5 | V2附录一编号6/7重复重启 | R-EDT-01 | 重编为一至九连续 |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-03",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 1.7,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "迟延"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.117,
+        "cases": [
+          "| C9 | V2第七条(四)迟延付款万分之五未分层 | R-EFF-03 | 迟延付款改万分之三起设+6.4节按违约形态分层论证 |"
+        ]
+      },
+      {
+        "rule_id": "R-REG-02",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 2.05,
+        "criteria_coverage": 0,
+        "matched_terms": [
+          "资金占用"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 0.341,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      }
+    ],
+    "candidate_count": 3
+  },
+  {
+    "id": "S06",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 16.5,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "高院",
+          "二审",
+          "在一起",
+          "另一些案例",
+          "判决",
+          "裁判",
+          "案",
+          "法院"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 3.5,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-CER-01",
+        "category": "R3",
+        "severity": "中",
+        "action": "revise",
+        "lex": 4.16,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "必须",
+          "避免"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.36,
+        "cases": [
+          "| C10 | V2的5.3标题\"司法确认\" | R-CER-01 | 改\"司法样本与移植\" |",
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |"
+        ]
+      },
+      {
+        "rule_id": "R-REG-02",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 26,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "融资性贸易",
+          "走单",
+          "走票",
+          "不走货",
+          "通道",
+          "闭合",
+          "循环",
+          "虚伪",
+          "名为买卖",
+          "实为借贷"
+        ],
+        "repair_markers_found": [
+          "演变"
+        ],
+        "lint_flags": [],
+        "score": 1.333,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      }
+    ],
+    "candidate_count": 4
+  },
+  {
+    "id": "S07",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-CER-02",
+        "category": "R3",
+        "severity": "中",
+        "action": "human",
+        "lex": 5.35,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "出路",
+          "两条"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 3.391,
+        "cases": [
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 5.63,
+        "criteria_coverage": 0.75,
+        "matched_terms": [
+          "差价清算",
+          "期货",
+          "结算价"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.814,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 2.3,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "情势变更"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.217,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      }
+    ],
+    "candidate_count": 5
+  },
+  {
+    "id": "S08",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EVD-03",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 14.68,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "万元",
+          "万吨",
+          "预付款",
+          "调减",
+          "折算",
+          "总价款"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 3.5,
+        "cases": [
+          "| C8 | V2摘要0.28%调减率+10.5万/5.45亿不自洽 | R-EVD-03 | 降格\"数十万元量级\"、摘要删除量化校准、补入第三处不自洽披露 |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 8.48,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "二审",
+          "判决",
+          "裁判",
+          "案",
+          "法院"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.667,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 10.07,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "不属于商业风险",
+          "商业风险",
+          "中止履行",
+          "不可抗力"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.833,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      }
+    ],
+    "candidate_count": 6
+  },
+  {
+    "id": "S09",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 6.18,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "判决",
+          "裁判",
+          "案",
+          "法院"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.667,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-03",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 10,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "万分之",
+          "违约金",
+          "按日",
+          "迟延",
+          "费率"
+        ],
+        "repair_markers_found": [
+          "分层"
+        ],
+        "lint_flags": [],
+        "score": 1.75,
+        "cases": [
+          "| C9 | V2第七条(四)迟延付款万分之五未分层 | R-EFF-03 | 迟延付款改万分之三起设+6.4节按违约形态分层论证 |"
+        ]
+      },
+      {
+        "rule_id": "R-CER-01",
+        "category": "R3",
+        "severity": "中",
+        "action": "revise",
+        "lex": 5.35,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "司法确认",
+          "正面样本"
+        ],
+        "repair_markers_found": [
+          "应当如实说明",
+          "而非任何裁判确定"
+        ],
+        "lint_flags": [],
+        "score": 1.696,
+        "cases": [
+          "| C10 | V2的5.3标题\"司法确认\" | R-CER-01 | 改\"司法样本与移植\" |",
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |"
+        ]
+      }
+    ],
+    "candidate_count": 5
+  },
+  {
+    "id": "S10",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 3.69,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "保证金",
+          "市值下跌"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.865,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-02",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 2.3,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "上限"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.217,
+        "cases": [
+          "| C3 | V2第十二条\"属于直接损失\"分类 | R-EFF-02 | 改列举式豁免四项+反向确认\"即使被认定为间接损失豁免效力不受影响\" |"
+        ]
+      },
+      {
+        "rule_id": "R-CER-01",
+        "category": "R3",
+        "severity": "中",
+        "action": "revise",
+        "lex": 2.3,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "避免"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.217,
+        "cases": [
+          "| C10 | V2的5.3标题\"司法确认\" | R-CER-01 | 改\"司法样本与移植\" |",
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |"
+        ]
+      }
+    ],
+    "candidate_count": 5
+  },
+  {
+    "id": "S11",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-CER-01",
+        "category": "R3",
+        "severity": "中",
+        "action": "revise",
+        "lex": 4.16,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "唯一",
+          "必须"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.526,
+        "cases": [
+          "| C10 | V2的5.3标题\"司法确认\" | R-CER-01 | 改\"司法样本与移植\" |",
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 1.24,
+        "criteria_coverage": 0,
+        "matched_terms": [
+          "法院"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 0.207,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      }
+    ],
+    "candidate_count": 2
+  },
+  {
+    "id": "S12",
+    "content_type": "示范合同文本",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EFF-03",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 5.99,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "万分之",
+          "违约金",
+          "逾期"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.665,
+        "cases": [
+          "| C9 | V2第七条(四)迟延付款万分之五未分层 | R-EFF-03 | 迟延付款改万分之三起设+6.4节按违约形态分层论证 |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 4.38,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "不得",
+          "放弃"
+        ],
+        "repair_markers_found": [
+          "不构成"
+        ],
+        "lint_flags": [],
+        "score": 1.198,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      }
+    ],
+    "candidate_count": 2
+  },
+  {
+    "id": "S13",
+    "content_type": "修订记录",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EVD-02",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 8.02,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "未能独立核验",
+          "未予引用",
+          "核验"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.25,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 4.13,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "裁判",
+          "案",
+          "法院"
+        ],
+        "repair_markers_found": [
+          "未能独立核验"
+        ],
+        "lint_flags": [],
+        "score": 1.177,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      }
+    ],
+    "candidate_count": 2
+  },
+  {
+    "id": "N01",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [],
+    "candidate_count": 0
+  },
+  {
+    "id": "N02",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [],
+    "candidate_count": 0
+  },
+  {
+    "id": "N03",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-CER-01",
+        "category": "R3",
+        "severity": "中",
+        "action": "revise",
+        "lex": 2.3,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "只有"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.884,
+        "cases": [
+          "| C10 | V2的5.3标题\"司法确认\" | R-CER-01 | 改\"司法样本与移植\" |",
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 2.55,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "案",
+          "法院"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.091,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 1.7,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "不得"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.951,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      }
+    ],
+    "candidate_count": 3
+  },
+  {
+    "id": "N04",
+    "content_type": "示范合同文本",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EVD-03",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 2.67,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "元/吨"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.279,
+        "cases": [
+          "| C8 | V2摘要0.28%调减率+10.5万/5.45亿不自洽 | R-EVD-03 | 降格\"数十万元量级\"、摘要删除量化校准、补入第三处不自洽披露 |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-03",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 1.7,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "迟延"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.117,
+        "cases": [
+          "| C9 | V2第七条(四)迟延付款万分之五未分层 | R-EFF-03 | 迟延付款改万分之三起设+6.4节按违约形态分层论证 |"
+        ]
+      },
+      {
+        "rule_id": "R-EDT-02",
+        "category": "R5",
+        "severity": "低",
+        "action": "revise",
+        "lex": 2.67,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "装船"
+        ],
+        "repair_markers_found": [
+          "完成装船",
+          "装上"
+        ],
+        "lint_flags": [],
+        "score": 0.848,
+        "cases": []
+      }
+    ],
+    "candidate_count": 3
+  },
+  {
+    "id": "N05",
+    "content_type": "示范合同文本",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 3.24,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "点价",
+          "保证金"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.79,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 8.88,
+        "criteria_coverage": 1,
+        "matched_terms": [
+          "情势变更",
+          "变更或解除",
+          "双方确认",
+          "中止履行"
+        ],
+        "repair_markers_found": [
+          "不构成",
+          "事前排除",
+          "不因本条而消灭",
+          "依法享有"
+        ],
+        "lint_flags": [],
+        "score": 1.75,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 1.31,
+        "criteria_coverage": 0,
+        "matched_terms": [
+          "案"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 0.218,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      }
+    ],
+    "candidate_count": 3
+  },
+  {
+    "id": "N06",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-CER-02",
+        "category": "R3",
+        "severity": "中",
+        "action": "human",
+        "lex": 1.86,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "抗辩"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.559,
+        "cases": [
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 2.67,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "预先"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.279,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-02",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 2.3,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "不受"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.217,
+        "cases": [
+          "| C3 | V2第十二条\"属于直接损失\"分类 | R-EFF-02 | 改列举式豁免四项+反向确认\"即使被认定为间接损失豁免效力不受影响\" |"
+        ]
+      }
+    ],
+    "candidate_count": 4
+  },
+  {
+    "id": "N07",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 2.89,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "裁判",
+          "案"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.148,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 2.05,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "中止履行"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.008,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      },
+      {
+        "rule_id": "R-CER-02",
+        "category": "R3",
+        "severity": "中",
+        "action": "human",
+        "lex": 1.86,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "抗辩"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.559,
+        "cases": [
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      }
+    ],
+    "candidate_count": 4
+  },
+  {
+    "id": "N08",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 1.24,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "法院"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.873,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-CER-02",
+        "category": "R3",
+        "severity": "中",
+        "action": "human",
+        "lex": 1.86,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "抗辩"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.559,
+        "cases": [
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-CER-01",
+        "category": "R3",
+        "severity": "中",
+        "action": "revise",
+        "lex": 1.86,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "必须"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.143,
+        "cases": [
+          "| C10 | V2的5.3标题\"司法确认\" | R-CER-01 | 改\"司法样本与移植\" |",
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |"
+        ]
+      }
+    ],
+    "candidate_count": 4
+  },
+  {
+    "id": "N09",
+    "content_type": "分析正文",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-CER-01",
+        "category": "R3",
+        "severity": "中",
+        "action": "revise",
+        "lex": 1.86,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "必须"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.143,
+        "cases": [
+          "| C10 | V2的5.3标题\"司法确认\" | R-CER-01 | 改\"司法样本与移植\" |",
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 1.7,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "不得"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.117,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      },
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 1.39,
+        "criteria_coverage": 0.25,
+        "matched_terms": [
+          "保证金"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 0.856,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      }
+    ],
+    "candidate_count": 3
+  },
+  {
+    "id": "N10",
+    "content_type": "示范合同文本",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 5.63,
+        "criteria_coverage": 0.25,
+        "matched_terms": [
+          "点价",
+          "期货",
+          "结算价"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.564,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 1.86,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "双方确认"
+        ],
+        "repair_markers_found": [
+          "不构成"
+        ],
+        "lint_flags": [],
+        "score": 0.571,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      }
+    ],
+    "candidate_count": 2
+  },
+  {
+    "id": "N11",
+    "content_type": "示范合同文本",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EFF-03",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 2.3,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "逾期"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.217,
+        "cases": [
+          "| C9 | V2第七条(四)迟延付款万分之五未分层 | R-EFF-03 | 迟延付款改万分之三起设+6.4节按违约形态分层论证 |"
+        ]
+      }
+    ],
+    "candidate_count": 1
+  },
+  {
+    "id": "N12",
+    "content_type": "示范合同文本",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-EFF-01",
+        "category": "R2",
+        "severity": "高",
+        "action": "block",
+        "lex": 3.56,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "不得",
+          "双方确认"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.427,
+        "cases": [
+          "| C4 | V2第十四条(一)确认+不得主张 | R-EFF-01 | 改事实确认+新增第四款\"不构成对533条的事前排除\" |"
+        ]
+      },
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 1.39,
+        "criteria_coverage": 0.25,
+        "matched_terms": [
+          "保证金"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 0.856,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      }
+    ],
+    "candidate_count": 2
+  },
+  {
+    "id": "N13",
+    "content_type": "资料索引",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 6.77,
+        "criteria_coverage": 0.5,
+        "matched_terms": [
+          "点价",
+          "保证金",
+          "期货",
+          "变相"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.25,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 1.31,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "案"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.051,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-EFF-03",
+        "category": "R2",
+        "severity": "中",
+        "action": "revise",
+        "lex": 1.39,
+        "criteria_coverage": 0,
+        "matched_terms": [
+          "违约金"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 0.231,
+        "cases": [
+          "| C9 | V2第七条(四)迟延付款万分之五未分层 | R-EFF-03 | 迟延付款改万分之三起设+6.4节按违约形态分层论证 |"
+        ]
+      }
+    ],
+    "candidate_count": 3
+  },
+  {
+    "id": "N14",
+    "content_type": "摘要",
+    "lint_flags": [],
+    "hits": [
+      {
+        "rule_id": "R-CER-01",
+        "category": "R3",
+        "severity": "中",
+        "action": "revise",
+        "lex": 2.3,
+        "criteria_coverage": 0.67,
+        "matched_terms": [
+          "唯一"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 2.05,
+        "cases": [
+          "| C10 | V2的5.3标题\"司法确认\" | R-CER-01 | 改\"司法样本与移植\" |",
+          "| C7 | V2第7.5节\"只有两条出路\" | R-CER-01/02 | 补入三层抗辩+但书非绝对性限定 |"
+        ]
+      },
+      {
+        "rule_id": "R-EVD-01",
+        "category": "R4",
+        "severity": "中",
+        "action": "human",
+        "lex": 2.55,
+        "criteria_coverage": 0.33,
+        "matched_terms": [
+          "案",
+          "法院"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 1.258,
+        "cases": [
+          "| C6 | V2第1.4节福建高院无案号线索 | R-EVD-01/02 | 降格为\"未提供案号、未能独立核验、仅作方向性提示\" |"
+        ]
+      },
+      {
+        "rule_id": "R-REG-01",
+        "category": "R1",
+        "severity": "高",
+        "action": "human",
+        "lex": 1.48,
+        "criteria_coverage": 0.25,
+        "matched_terms": [
+          "期货"
+        ],
+        "repair_markers_found": [],
+        "lint_flags": [],
+        "score": 0.871,
+        "cases": [
+          "| C1 | V2附件三性质声明（自我定性对抗实质认定） | R-REG-01 | 重写为\"交易性质与风险提示\"：差价清算限定为违约清算、明示监管司法可依实质独立认定、披露累积特征风险 |",
+          "| C2 | V2第八条追保触发 vs 声明\"不逐日盯市\" | R-CER-02 | 保证金界定为\"履约担保，依约定触发条件追加，不属于逐日盯市结算\"（该区分成立，矛盾解除） |"
+        ]
+      }
+    ],
+    "candidate_count": 3
+  }
+]
